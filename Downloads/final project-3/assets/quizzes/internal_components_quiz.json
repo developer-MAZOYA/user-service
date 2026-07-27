@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What are internal components?",
+    "options": [
+      "Devices outside a computer",
+      "Hardware parts located inside a computer",
+      "Output devices",
+      "Portable storage devices"
+    ],
+    "answer": "Hardware parts located inside a computer"
+  },
+  {
+    "question": "Which component is known as the brain of the computer?",
+    "options": [
+      "RAM",
+      "Motherboard",
+      "CPU",
+      "Power Supply Unit"
+    ],
+    "answer": "CPU"
+  },
+  {
+    "question": "Which component temporarily stores data and programs currently in use?",
+    "options": [
+      "SSD",
+      "RAM",
+      "Monitor",
+      "Printer"
+    ],
+    "answer": "RAM"
+  },
+  {
+    "question": "Which component connects all parts of a computer together?",
+    "options": [
+      "Motherboard",
+      "Speaker",
+      "Keyboard",
+      "USB Flash Drive"
+    ],
+    "answer": "Motherboard"
+  },
+  {
+    "question": "What is the function of the Power Supply Unit (PSU)?",
+    "options": [
+      "To display images",
+      "To store files",
+      "To provide electrical power to computer components",
+      "To process instructions"
+    ],
+    "answer": "To provide electrical power to computer components"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "title": "Input Devices",
+  "description": "Input devices allow users to enter data and instructions into a computer.",
+  "content": [
+    {
+      "heading": "What are Input Devices?",
+      "text": "Input devices are hardware components that allow users to enter data and instructions into a computer. They translate human actions or events into signals that the computer can understand and process. Examples of input devices include keyboards, mice, scanners, and microphones."
+    },
+    {
+      "heading": "Keyboard",
+      "text": "A keyboard is used to type letters, numbers and commands into a computer. It consists of keys that represent characters and functions. It is one of the most common input devices used for data entry and communication with a computer."
+    },
+    {
+      "heading": "Mouse",
+      "text": "A mouse is used to point, click, drag and select items on a computer screen. It typically has buttons and a scroll wheel to facilitate navigation and interaction with the computer's graphical user interface. It allows users to control the movement of the cursor and interact with software applications."
+    },
+    {
+      "heading": "Scanner",
+      "text": "A scanner converts printed documents and images into digital form. It uses light to capture the details of the document and creates a digital image that can be stored, edited, or shared on a computer. Scanners are commonly used for digitizing photos, documents, and artwork."
+    },
+    {
+      "heading": "Microphone",
+      "text": "A microphone is used to input sound and voice into a computer. It converts sound waves into electrical signals that can be processed by the computer. Microphones are commonly used for voice recording, video conferencing, and voice commands."
+    }
+  ]
+}

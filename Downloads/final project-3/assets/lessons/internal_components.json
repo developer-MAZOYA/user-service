@@ -1,0 +1,22 @@
+{
+  "title": "Internal Components",
+  "description": "Components found inside the computer system unit. These components work together to ensure the computer functions properly. Understanding these components is essential for troubleshooting and upgrading your computer.",
+  "content": [
+    {
+      "heading": "Central Processing Unit (CPU)",
+      "text": "The CPU is the brain of the computer. It processes instructions and performs calculations. The speed and performance of a computer are largely determined by the CPU. It is responsible for executing programs and managing the flow of data within the computer. The CPU consists of two main parts: the control unit, which directs the flow of data, and the arithmetic logic unit (ALU), which performs mathematical and logical operations."
+    },
+    {
+      "heading": "Random Access Memory (RAM)",
+      "text": "RAM temporarily stores data and programs that are currently in use by the computer. It allows for quick access to data, which helps improve the performance of the computer. The more RAM a computer has, the more programs it can run simultaneously without slowing down. RAM is volatile memory, meaning that it loses its data when the computer is turned off. It is essential for multitasking and running complex applications."
+    },
+    {
+      "heading": "Motherboard",
+      "text": "The motherboard is the main circuit board that connects all computer components together. It provides the necessary connections for the CPU, RAM, storage devices, and other peripherals to communicate with each other. The motherboard also contains slots for expansion cards, such as graphics cards and sound cards, which can enhance the computer's capabilities. It is a crucial component that ensures all parts of the computer work together seamlessly."
+    },
+    {
+      "heading": "Power Supply Unit (PSU)",
+      "text": "The Power Supply Unit converts electrical power from a wall outlet into power that the computer can use. It provides the necessary voltage and current to power the internal components of the computer. The PSU is responsible for ensuring that the computer receives a stable and reliable power supply, which is essential for the proper functioning of the computer. A high-quality PSU can help prevent damage to the computer's components and improve overall performance."
+    }
+  ]
+}

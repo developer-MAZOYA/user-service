@@ -1,0 +1,56 @@
+[
+  {
+    "question": "What is the main function of an operating system?",
+    "options": [
+      "Manage hardware and software",
+      "Create websites",
+      "Print documents",
+      "Play music"
+    ],
+    "answer": "Manage hardware and software"
+  },
+
+  {
+    "question": "Which of the following is an operating system?",
+    "options": [
+      "Windows",
+      "Microsoft Word",
+      "Chrome",
+      "PowerPoint"
+    ],
+    "answer": "Windows"
+  },
+
+  {
+    "question": "Which resource is managed by an operating system?",
+    "options": [
+      "Memory",
+      "Paper",
+      "Ink",
+      "Keyboard cable"
+    ],
+    "answer": "Memory"
+  },
+
+  {
+    "question": "Linux is a...",
+    "options": [
+      "Operating System",
+      "Browser",
+      "Database",
+      "Printer"
+    ],
+    "answer": "Operating System"
+  },
+
+  {
+    "question": "The operating system acts as...",
+    "options": [
+      "An interface between user and hardware",
+      "A game",
+      "A keyboard",
+      "A monitor"
+    ],
+    "answer": "An interface between user and hardware"
+  }
+]

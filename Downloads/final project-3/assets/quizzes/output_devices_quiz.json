@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the main purpose of an output device?",
+    "options": [
+      "To enter data",
+      "To display or present information",
+      "To store files",
+      "To process data"
+    ],
+    "answer": "To display or present information"
+  },
+  {
+    "question": "Which output device displays information on a screen?",
+    "options": [
+      "Keyboard",
+      "Monitor",
+      "Mouse",
+      "Scanner"
+    ],
+    "answer": "Monitor"
+  },
+  {
+    "question": "Which output device produces hard copies of documents?",
+    "options": [
+      "Speaker",
+      "Printer",
+      "Projector",
+      "Mouse"
+    ],
+    "answer": "Printer"
+  },
+  {
+    "question": "Which output device is used to hear audio from a computer?",
+    "options": [
+      "Monitor",
+      "Speaker",
+      "Keyboard",
+      "Scanner"
+    ],
+    "answer": "Speaker"
+  },
+  {
+    "question": "Which output device displays images onto a large screen or wall?",
+    "options": [
+      "Printer",
+      "Projector",
+      "Speaker",
+      "Mouse"
+    ],
+    "answer": "Projector"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "title": "Operating Systems",
+  "description": "An operating system (OS) is system software that manages computer hardware and software resources while providing services for application programs.",
+
+  "content": [
+    {
+      "heading": "What is an Operating System?",
+      "text": "An operating system acts as an interface between the user and computer hardware. It controls the execution of programs and manages all system resources."
+    },
+
+    {
+      "heading": "Functions",
+      "text": "An operating system manages memory, processes, files, devices and security. It also provides the graphical user interface that users interact with."
+    },
+
+    {
+      "heading": "Examples",
+      "text": "Common operating systems include Windows, Linux, macOS and Android."
+    }
+  ]
+}

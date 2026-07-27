@@ -1,0 +1,22 @@
+{
+  "title": "Storage Devices",
+  "description": "Devices used to store data and information. They can be internal or external and come in various forms, each with its own advantages and disadvantages. Understanding the different types of storage devices is essential for choosing the right one for your needs.",
+  "content": [
+    {
+      "heading": "Hard Disk Drive (HDD)",
+      "text": "A Hard Disk Drive stores data permanently using magnetic disks. It provides large storage capacity and is commonly found in desktop computers. HDDs are slower than SSDs but are more affordable for larger storage needs. An HDD consists of spinning disks and a read/write head that moves across the surface to access data. It is important to handle HDDs with care as they are susceptible to physical damage."
+    },
+    {
+      "heading": "Solid State Drive (SSD)",
+      "text": "A Solid State Drive stores data using flash memory. SSDs are faster, quieter and more durable than HDDs. They are commonly used in laptops and high-performance computers. SSDs have no moving parts, which makes them more resistant to physical shock and less prone to failure. However, they are generally more expensive than HDDs for the same storage capacity."
+    },
+    {
+      "heading": "USB Flash Drive",
+      "text": "A USB Flash Drive is a portable storage device used to transfer and store files between computers and other devices. It is small, lightweight and easy to use, making it a popular choice for data storage and transfer. USB Flash Drives are available in various storage capacities and can be easily plugged into a USB port on a computer or other compatible device. They are commonly used for backing up important files, sharing data with others and carrying files on the go."
+    },
+    {
+      "heading": "Memory Card",
+      "text": "A Memory Card is a small storage device commonly used in smartphones, cameras and tablets. It provides additional storage space for photos, videos and other data. Memory Cards come in various formats such as SD (Secure Digital), microSD and CompactFlash. They are compact, portable and can be easily inserted into compatible devices. Memory Cards are widely used for storing media files and expanding the storage capacity of mobile devices."
+    }
+  ]
+}

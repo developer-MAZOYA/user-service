@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the main purpose of an input device?",
+    "options": [
+      "To display information",
+      "To store data",
+      "To enter data into a computer",
+      "To print documents"
+    ],
+    "answer": "To enter data into a computer"
+  },
+  {
+    "question": "Which input device is used to type letters, numbers and commands?",
+    "options": [
+      "Monitor",
+      "Keyboard",
+      "Speaker",
+      "Printer"
+    ],
+    "answer": "Keyboard"
+  },
+  {
+    "question": "Which input device is used to point, click and select items on a screen?",
+    "options": [
+      "Scanner",
+      "Mouse",
+      "Monitor",
+      "Projector"
+    ],
+    "answer": "Mouse"
+  },
+  {
+    "question": "What is the function of a scanner?",
+    "options": [
+      "To produce sound",
+      "To display images",
+      "To convert printed documents into digital form",
+      "To store files"
+    ],
+    "answer": "To convert printed documents into digital form"
+  },
+  {
+    "question": "Which input device is used to capture sound and voice?",
+    "options": [
+      "Microphone",
+      "Speaker",
+      "Printer",
+      "Monitor"
+    ],
+    "answer": "Microphone"
+  }
+]

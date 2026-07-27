@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the main purpose of a storage device?",
+    "options": [
+      "To display information",
+      "To store data and files",
+      "To enter data",
+      "To produce sound"
+    ],
+    "answer": "To store data and files"
+  },
+  {
+    "question": "Which storage device uses magnetic disks to store data?",
+    "options": [
+      "SSD",
+      "Memory Card",
+      "USB Flash Drive",
+      "Hard Disk Drive (HDD)"
+    ],
+    "answer": "Hard Disk Drive (HDD)"
+  },
+  {
+    "question": "Which storage device uses flash memory and is faster than an HDD?",
+    "options": [
+      "SSD",
+      "Monitor",
+      "Printer",
+      "Speaker"
+    ],
+    "answer": "SSD"
+  },
+  {
+    "question": "Which storage device is commonly used to transfer files between computers?",
+    "options": [
+      "CPU",
+      "USB Flash Drive",
+      "RAM",
+      "Motherboard"
+    ],
+    "answer": "USB Flash Drive"
+  },
+  {
+    "question": "Which storage device is commonly used in smartphones and cameras?",
+    "options": [
+      "Memory Card",
+      "CPU",
+      "Monitor",
+      "Keyboard"
+    ],
+    "answer": "Memory Card"
+  }
+]

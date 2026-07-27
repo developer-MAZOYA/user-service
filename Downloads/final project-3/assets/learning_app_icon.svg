@@ -1,0 +1,79 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C4DFF"/>
+      <stop offset="100%" stop-color="#FF6EC7"/>
+    </linearGradient>
+    <linearGradient id="bookLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#FFB627"/>
+    </linearGradient>
+    <linearGradient id="bookRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06D6A0"/>
+      <stop offset="100%" stop-color="#04B589"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <!-- sparkle stars -->
+  <g fill="#FFFFFF" opacity="0.9">
+    <path d="M 195 205 L 210 245 L 250 260 L 210 275 L 195 315 L 180 275 L 140 260 L 180 245 Z"/>
+    <path d="M 845 300 L 855 328 L 883 338 L 855 348 L 845 376 L 835 348 L 807 338 L 835 328 Z"/>
+    <path d="M 815 720 L 826 750 L 856 761 L 826 772 L 815 802 L 804 772 L 774 761 L 804 750 Z"/>
+  </g>
+
+  <!-- open book -->
+  <g transform="translate(512,565)">
+    <!-- spine shadow -->
+    <ellipse cx="0" cy="118" rx="255" ry="30" fill="#3A1D7A" opacity="0.25"/>
+
+    <!-- left page -->
+    <path d="M 0 -95
+             C -90 -130, -200 -120, -255 -90
+             L -255 95
+             C -200 65, -90 75, 0 108
+             Z"
+          fill="url(#bookLeft)" stroke="#7A4E00" stroke-opacity="0.15" stroke-width="4"/>
+
+    <!-- right page -->
+    <path d="M 0 -95
+             C 90 -130, 200 -120, 255 -90
+             L 255 95
+             C 200 65, 90 75, 0 108
+             Z"
+          fill="url(#bookRight)" stroke="#02543F" stroke-opacity="0.15" stroke-width="4"/>
+
+    <!-- center spine -->
+    <rect x="-8" y="-100" width="16" height="205" rx="6" fill="#FFFFFF" opacity="0.55"/>
+
+    <!-- text lines left page -->
+    <g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.75">
+      <line x1="-215" y1="-45" x2="-70" y2="-62"/>
+      <line x1="-215" y1="-10" x2="-60" y2="-27"/>
+      <line x1="-215" y1="25" x2="-60" y2="8"/>
+    </g>
+
+    <!-- text lines right page -->
+    <g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.75">
+      <line x1="70" y1="-62" x2="215" y2="-45"/>
+      <line x1="60" y1="-27" x2="215" y2="-10"/>
+      <line x1="60" y1="8" x2="215" y2="25"/>
+    </g>
+  </g>
+
+  <!-- lightbulb of ideas above the book -->
+  <g transform="translate(512,300)">
+    <circle cx="0" cy="0" r="78" fill="#FFF3B0"/>
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#FFD166" stroke-width="10"/>
+    <path d="M -22 20 L -22 45 C -22 58 -10 65 0 65 C 10 65 22 58 22 45 L 22 20 Z" fill="#FFB627"/>
+    <rect x="-18" y="60" width="36" height="14" rx="6" fill="#7A4E00" opacity="0.5"/>
+    <path d="M 0 -95 L 0 -70 M -70 -55 L -55 -40 M 70 -55 L 55 -40" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>
